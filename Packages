@@ -15,6 +15,21 @@ MD5sum: 785c44c4f788b0446c02ad15a550dac1
 SHA1: 6f001dda09cee2d03bad846774f823117151c030
 SHA256: 8bcafcc4a71c1cd3724feafae3e92227344c774c22567c1644929c21497b8f6d
 
+Package: com.ariweinstein.pbtools
+Name: pbtools
+Depends: 
+Description: An awesome tool of some sort!!
+Maintainer: AriX
+Author: AriX
+Section: System
+Architecture: iphoneos-arm64e
+Version: 0.0.1-4+debug
+Filename: debs/com.ariweinstein.pbtools_0.0.1-4+debug_iphoneos-arm64e.deb
+Size: 5440
+MD5sum: f8dc8b01be2203a7720e76ff5da99aa4
+SHA1: 288fce069c385d7f6d916ca1e969d70228a6f188
+SHA256: 2c0f5265bb826b0f1d15d04b133c37377f4cff0d1b2a95d00b98e6972d61e986
+
 Package: com.crossdarkrix.adguardhome
 Name: AdGuardHome (rootless)
 Description: Network-wide ads & trackers blocking DNS server
