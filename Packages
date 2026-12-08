@@ -1,0 +1,140 @@
+Package: com.crossdarkrix.adguardhome
+Name: AdGuardHome (rootless)
+Description: Network-wide ads & trackers blocking DNS server
+Section: Utilities
+Architecture: iphoneos-arm64
+Author: CrossDarkrix <crossdark1111@boxfi.uk>
+Homepage: https://crossdarkrix.f5.si/
+Depiction: https://crossdarkrix.f5.si/guard.png
+Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
+Icon: file:///var/jb/opt/ADG/com.crossdarkrix.adguard.png
+Version: 2.1.1.0-b.2
+Depends: python3, zsh
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64.deb
+Size: 18305824
+MD5sum: 284c5cae6d00d0f7791a9e9cf01132d9
+SHA1: 07cb4730d3faaf904458eb493fb62d1c5cf6e1f8
+SHA256: 6626ce7214eecf8af7cefe0a0355aacbcc8431396a38dbf596f92e94740051bd
+
+Package: com.crossdarkrix.adguardhome
+Name: AdGuardHome (roothide)
+Description: Network-wide ads & trackers blocking DNS server
+Section: Utilities
+Architecture: iphoneos-arm64e
+Author: CrossDarkrix <crossdark1111@boxfi.uk>
+Homepage: https://crossdarkrix.f5.si/
+Depiction: https://crossdarkrix.f5.si/guard.png
+Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
+Icon: file:///var/jb/opt/ADG/com.crossdarkrix.adguard.png
+Version: 2.1.1.0-b.2
+Depends: python3, zsh
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64e.deb
+Size: 18310672
+MD5sum: af75ac1e306f8979a15ec5be72c07044
+SHA1: fe4cbaf4919818ee7f698cf12ddea26d1168dd56
+SHA256: c3e584c8460820089fc07f5ad33296e0c152bba649eeba3a5e0c361cc6576350
+
+Package: com.crossdarkrix.airplay
+Name: Airplay Speaker (rootless)
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: CrossDarkrix
+Description: receive Airplay to iOS
+Section: Networking
+Icon: file:///var/jb/usr/local/airplay-ios/icon.png
+Filename: debs/com.crossdarkrix.airplay_1.0.1_iphoneos-arm64.deb
+Size: 1499676
+MD5sum: 49fec7bd1891940fd130c0c5b2820143
+SHA1: 5ac449e3dca5ad361595b15ebe6afef8c78cf459
+SHA256: 4a0e7871fa28fbfdacf643a0ba32f9e8a66ce5db7cff59289da32869ad087cd1
+
+Package: com.crossdarkrix.airplay
+Name: Airplay Speaker (rootless)
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: CrossDarkrix
+Description: receive Airplay to iOS
+Section: Networking
+Icon: file:///var/jb/usr/local/airplay-ios/icon.png
+Filename: debs/com.crossdarkrix.airplay_1.0.1_iphoneos-arm64e.deb
+Size: 1499680
+MD5sum: da2328210aa53aa3451015d9a198448c
+SHA1: 83475593f05c6a5316a957964bd68c2fb2d89c6f
+SHA256: 037ae06325ff047316e4a0feea012743ac8b59e5e6f921ab9974a898227eec37
+
+Package: com.crossdarkrix.goglances
+Name: GoGlances
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: CrossDarkrix
+Description: Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. nicolargo.
+Section: Utilities
+Icon: file:///var/jb/usr/local/goglances/icon.png
+Filename: debs/com.crossdarkrix.goglances_1.0.0_iphoneos-arm64.deb
+Size: 4716996
+MD5sum: 6d18e9e58e997f4944194cc6eba9e42a
+SHA1: f2b3e09df011ee243f5729c4c87e90fddd62851e
+SHA256: 48a4c594aea3c3c40b400018c99bbde156264678deb3ca5f06330ae6635dc7e0
+
+Package: com.crossdarkrix.goglances
+Name: GoGlances
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: CrossDarkrix
+Description: Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. nicolargo.
+Section: Utilities
+Icon: file:///var/jb/usr/local/goglances/icon.png
+Filename: debs/com.crossdarkrix.goglances_1.0.0_iphoneos-arm64e.deb
+Size: 4717000
+MD5sum: 54d8ac536ef2dacf95f8a0412efce5e8
+SHA1: 2332db040d25afcc522382f52cf97697daf367e0
+SHA256: dc66e74271a97fd97fdda35ce7cb14863272fbe7ebdcbf2c6668f87cde9955e0
+
+Package: com.crossdarkrix.nodejs
+Name: Node.js 18
+Version: 18.20.4-11
+Architecture: iphoneos-arm64
+Description: Node.js JavaScript runtime for iOS
+ Node.js 18.20.4 compiled for jailbroken iOS devices.
+ Includes V8 JavaScript engine with iOS-optimized flags.
+ Perfect for running JavaScript applications, npm packages, and CLI tools.
+Maintainer: CrossDarkrix
+Author: imcynic
+Section: Development
+Depends: firmware (>= 15.0), zsh, ldid
+Provides: nodejs, node
+Tag: purpose::console, role::developer
+Homepage: https://nodejs.org
+Depiction: https://github.com/imcynic/nodejs-ios
+SileoDepiction: https://github.com/imcynic/nodejs-ios
+Icon: file:///var/jb/usr/local/lib/nodejs/node.png
+Filename: debs/com.crossdarkrix.nodejs_18.20.4-11_iphoneos-arm64.deb
+Size: 12947012
+MD5sum: 7fafc107477756701095f5c744f8b794
+SHA1: a0b12cebaa3f1d052d10574123febe79a2717c44
+SHA256: 1bea2a676ece7e4150b1e34e3983130b47d4f9cb675ea97dcc5257b7d32c6816
+
+Package: com.crossdarkrix.nodejs
+Name: Node.js 18 (RootHide)
+Version: 18.20.4-11
+Architecture: iphoneos-arm64e
+Description: Node.js JavaScript runtime for iOS
+ Node.js 18.20.4 compiled for jailbroken iOS devices.
+ Includes V8 JavaScript engine with iOS-optimized flags.
+ Perfect for running JavaScript applications, npm packages, and CLI tools.
+Maintainer: CrossDarkrix
+Author: imcynic
+Section: Development
+Depends: firmware (>= 15.0), zsh, ldid
+Provides: nodejs, node
+Tag: purpose::console, role::developer
+Homepage: https://nodejs.org
+Depiction: https://github.com/imcynic/nodejs-ios
+SileoDepiction: https://github.com/imcynic/nodejs-ios
+Icon: file:///var/jb/usr/local/lib/nodejs/node.png
+Filename: debs/com.crossdarkrix.nodejs_18.20.4-11_iphoneos-arm64e.deb
+Size: 12947420
+MD5sum: d735c04047df7eb048b4b2c330a1f9a7
+SHA1: d8468a0f33da8fe8a01d31ea5c06f54b6447e0c8
+SHA256: 6ee19f28019c369e3c47f2d4dad6c68033a637599f0629b5634192e968f08379
+
