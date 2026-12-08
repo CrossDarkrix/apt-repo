@@ -48,7 +48,7 @@ jobs:
       - name: Bump a dummy file to retrigger Pages build
         if: steps.commit.outputs.pushed == 'true'
         run: |
-          sleep 120
+          sleep 150
           date -u +"%Y-%m-%dT%H:%M:%SZ" > .pages-bump
           git add .pages-bump
           git commit -m "Pages bump [skip ci]"
