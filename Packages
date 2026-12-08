@@ -170,6 +170,21 @@ MD5sum: d735c04047df7eb048b4b2c330a1f9a7
 SHA1: d8468a0f33da8fe8a01d31ea5c06f54b6447e0c8
 SHA256: 6ee19f28019c369e3c47f2d4dad6c68033a637599f0629b5634192e968f08379
 
+Package: com.fiore.trolldecrypt
+Name: TrollDecrypt
+Description: Decrypt iOS apps with TrollStore
+Maintainer: fiore
+Author: fiore
+Section: Applications
+Architecture: iphoneos-arm64
+Version: 1.2.4
+Installed-Size: 4156
+Filename: debs/com.fiore.trolldecrypt_1.2.4_iphoneos-arm64.deb
+Size: 3249058
+MD5sum: 021db835ba866b021d7d15ea1c52d81f
+SHA1: 808d3bc603d2416fc2a2a227fa759908a30260a1
+SHA256: 3faeb16588b5a71c44e37e1fc421942fdfbecac96a97e6a6561b3ae1ce10524a
+
 Package: net.angelxwind.airspeaker-arm64
 Name: AirSpeaker(arm64)
 Description: Use your iOS device as an AirPlay speaker!
