@@ -31,6 +31,15 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      # コミット済みのメタデータには頼らず、デプロイ直前に
+      # make_repo.py で生成し直す。これでアーティファクトには
+      # 常に最新の Packages / Release / index.html が入る。
+      - name: Generate Packages / Release / index.html
+        run: python3 make_repo.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
