@@ -289,20 +289,32 @@ def build_release(file_blobs):
 
 def build_index_html(stanzas):
     """簡素なリポジトリ紹介ページ (UTF-8) を組み立てる。"""
+    # Architecture 値と脱獄タイプの対応 (roothide と rootless は中身が
+    # 同じでアーキテクチャだけが違うため、併記して見分けられるようにする)
+    arch_labels = {
+        "iphoneos-arm64": "rootless",
+        "iphoneos-arm64e": "roothide",
+        "iphoneos-arm": "rootful",
+    }
     rows = []
     for _pkg, _ver, _fields, info in stanzas:
         name = info.get("name") or info.get("package", "")
         desc = info.get("description", "").split("\n")[0]
+        arch = info.get("architecture", "")
+        arch_text = arch
+        if arch in arch_labels:
+            arch_text = "{} ({})".format(arch, arch_labels[arch])
         try:
             size_text = "{:,}".format(int(info.get("size", "0")))
         except ValueError:
             size_text = info.get("size", "")
         rows.append(
             "<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td>"
-            "<td>{}</td></tr>".format(
+            "<td>{}</td><td>{}</td></tr>".format(
                 html.escape(info.get("package", "")),
                 html.escape(name),
                 html.escape(info.get("version", "")),
+                html.escape(arch_text),
                 html.escape(size_text),
                 html.escape(desc),
             ))
@@ -335,8 +347,8 @@ APT リポジトリ (Sileo / Zebra 用) です。</p>
 <p>このリポジトリは署名なし (Release.gpg なし) で公開されています。</p>
 <h2>パッケージ一覧</h2>
 <table>
-<tr><th>Package</th><th>Name</th><th>Version</th><th>Size</th>
-<th>Description</th></tr>
+<tr><th>Package</th><th>Name</th><th>Version</th><th>Architecture</th>
+<th>Size</th><th>Description</th></tr>
 {rows}
 </table>
 </body>
