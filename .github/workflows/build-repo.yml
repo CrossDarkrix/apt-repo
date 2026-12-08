@@ -8,10 +8,15 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -39,17 +44,23 @@ jobs:
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      # GitHub Pages はブランチ方式だと1回目の push だけでは
-      # ビルドが走らず、反映されないことがある。
-      # メタデータを push した時だけ、少し待ってから別のファイルを
-      # 更新する2回目の push を行い、Pages のビルドを確実に起こす。
-      # .pages-bump は debs/** のトリガ対象外なので、この workflow が
-      # 再帰することはない。
-      - name: Bump a dummy file to retrigger Pages build
+      # static.yml の通常デプロイは、メタデータのコミット前に
+      # 走り出すと古い内容を公開してしまうことがある。
+      # そこで、メタデータを push した時だけ少し待ってから、
+      # この workflow 自身がもう一度デプロイし直し、
+      # 新しいメタデータ入りの内容で確実に上書きする。
+      # 待つのは static.yml 側のデプロイとぶつからないため。
+      - name: Wait for static.yml deployment to settle
         if: steps.commit.outputs.pushed == 'true'
-        run: |
-          sleep 150
-          date -u +"%Y-%m-%dT%H:%M:%SZ" > .pages-bump
-          git add .pages-bump
-          git commit -m "Pages bump [skip ci]"
-          git push
+        run: sleep 120
+
+      - name: Upload Pages artifact (second deployment)
+        if: steps.commit.outputs.pushed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages (second deployment)
+        if: steps.commit.outputs.pushed == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
