@@ -25,13 +25,31 @@ jobs:
         run: python3 make_repo.py
 
       - name: Commit metadata if changed
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add Packages Packages.gz Packages.bz2 Release index.html
           if git diff --cached --quiet; then
             echo "No metadata changes."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "Update repo metadata [skip ci]"
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # GitHub Pages はブランチ方式だと1回目の push だけでは
+      # ビルドが走らず、反映されないことがある。
+      # メタデータを push した時だけ、少し待ってから別のファイルを
+      # 更新する2回目の push を行い、Pages のビルドを確実に起こす。
+      # .pages-bump は debs/** のトリガ対象外なので、この workflow が
+      # 再帰することはない。
+      - name: Bump a dummy file to retrigger Pages build
+        if: steps.commit.outputs.pushed == 'true'
+        run: |
+          sleep 120
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .pages-bump
+          git add .pages-bump
+          git commit -m "Pages bump [skip ci]"
+          git push
