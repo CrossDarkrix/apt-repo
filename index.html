@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossDarkrix APT Repository</title>
+<style>
+body { font-family: sans-serif; margin: 2em auto; max-width: 44em;
+       padding: 0 1em; line-height: 1.7; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #999; padding: 0.3em 0.6em;
+          text-align: left; font-size: 0.9em; }
+code { background: #eee; padding: 0.1em 0.4em; }
+</style>
+</head>
+<body>
+<h1>CrossDarkrix APT Repository</h1>
+<p>CrossDarkrix が公開している脱獄 iOS 向けパッケージの
+APT リポジトリ (Sileo / Zebra 用) です。</p>
+<h2>リポジトリの追加方法</h2>
+<p>Sileo または Zebra のソース追加で、次の URL を入力してください。</p>
+<p><code>https://crossdarkrix.github.io/apt-repo/</code></p>
+<p><a href="sileo://source/https://crossdarkrix.github.io/apt-repo/">Sileo で追加</a> /
+<a href="zbra://sources/add/https://crossdarkrix.github.io/apt-repo/">Zebra で追加</a></p>
+<p>このリポジトリは署名なし (Release.gpg なし) で公開されています。</p>
+<h2>パッケージ一覧</h2>
+<table>
+<tr><th>Package</th><th>Name</th><th>Version</th><th>Size</th>
+<th>Description</th></tr>
+<tr><td>com.crossdarkrix.adguardhome</td><td>AdGuardHome (rootless)</td><td>2.1.1.0-b.2</td><td>18,306,004</td><td>Network-wide ads &amp; trackers blocking DNS server</td></tr>
+<tr><td>com.crossdarkrix.goglances</td><td>goglances</td><td>0.5.0</td><td>5,536,600</td><td>Lightweight system monitor in Go (Glances-like). Web UI and JSON API on port 61208.</td></tr>
+<tr><td>com.crossdarkrix.nodejs</td><td>Node.js 18</td><td>18.20.4-11</td><td>12,947,012</td><td>Node.js JavaScript runtime for iOS</td></tr>
+</table>
+</body>
+</html>
