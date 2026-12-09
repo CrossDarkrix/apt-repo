@@ -183,13 +183,13 @@ Homepage: https://cydia.akemi.ai/
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
 Maintainer: Karen/あけみ <karen@akemi.ai>
 Icon: file:///var/jb/Library/KarenRepoIcons/net.angelxwind.airspeaker.png
-Version: 10.0.0
+Version: 10.0.1
 Installed-Size: 5696
-Filename: debs/net.angelxwind.airspeaker-arm64_10.0.0_iphoneos-arm64.deb
-Size: 3126460
-MD5sum: fc1e480b3874f1fb4a1c400598d5ee41
-SHA1: c9063e3b2707ad1e4f1e3406aee31a6918cb7b44
-SHA256: ef90c9f430eb7e14b4f07d001891f7a9d3ed9bc88f1340def912b37173052cf9
+Filename: debs/net.angelxwind.airspeaker-arm64_10.0.1_iphoneos-arm64.deb
+Size: 3126456
+MD5sum: 223dd212aeee43275e4e7ddddce003e9
+SHA1: 5a85cd4322334a76d8cd2e06ee6936accda6f16b
+SHA256: d6972057a095697efff9f70c39d31eaf2ffa29f5a46473c4f4d52f3eba51db84
 
 Package: net.angelxwind.airspeaker-arm64
 Name: AirSpeaker (RootHide)
@@ -204,11 +204,11 @@ Homepage: https://cydia.akemi.ai/
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
 Maintainer: Karen/あけみ <karen@akemi.ai>
 Icon: file:///var/jb/Library/KarenRepoIcons/net.angelxwind.airspeaker.png
-Version: 10.0.0
+Version: 10.0.1
 Installed-Size: 5696
-Filename: debs/net.angelxwind.airspeaker-arm64_10.0.0_iphoneos-arm64e.deb
-Size: 3126464
-MD5sum: ebb36bf33faa0966cbb0109ddba6d6c9
-SHA1: 084e4b17a536696c7923bf955fd221978c88e466
-SHA256: f9ccbd0708f1fbbcbd4cc98c78b537ae231804bbb2e3df9d621bc9b40632ff9c
+Filename: debs/net.angelxwind.airspeaker-arm64_10.0.1_iphoneos-arm64e.deb
+Size: 3126460
+MD5sum: 8b67c7d2307534e34fe49f3d7c11b2e2
+SHA1: f46b1efb17e1848c194eed1222039e7bd9ffbde2
+SHA256: 460815ef09dad94bbc64e2ab88cc2a002e6838e900d84433cc1ee3bc2f2141bc
 
