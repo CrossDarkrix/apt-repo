@@ -97,32 +97,34 @@ SHA1: db874af013e5e24102a43e0ff09c66fe5ad58ed4
 SHA256: dd80a2a0e34599ddb845131dbd4c2a7cdf93a58409f3a5efa9e8f18ce5f0065d
 
 Package: com.crossdarkrix.goglances
-Name: GoGlances
-Version: 1.0.0
+Name: GoGlances (rootless)
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: CrossDarkrix
-Description: Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. nicolargo.
+Description: GoGlances an Eye on your system.
 Section: Utilities
+Depends: python3, zsh
 Icon: file:///var/jb/usr/local/goglances/icon.png
-Filename: debs/com.crossdarkrix.goglances_1.0.0_iphoneos-arm64.deb
-Size: 4716996
-MD5sum: 6d18e9e58e997f4944194cc6eba9e42a
-SHA1: f2b3e09df011ee243f5729c4c87e90fddd62851e
-SHA256: 48a4c594aea3c3c40b400018c99bbde156264678deb3ca5f06330ae6635dc7e0
+Filename: debs/com.crossdarkrix.goglances_1.0.1_iphoneos-arm64.deb
+Size: 4716960
+MD5sum: a90664e44645487a5cb409d2f4efc28b
+SHA1: 4f5125a58095fec9fc4b6c08acce97fcaa98b372
+SHA256: bcd019a4b51a04a65035754320f99c5349a4e1d20147e5d95f0013366c12bc5c
 
 Package: com.crossdarkrix.goglances
-Name: GoGlances
-Version: 1.0.0
+Name: GoGlances (RootHide)
+Version: 1.0.1
 Architecture: iphoneos-arm64e
 Maintainer: CrossDarkrix
-Description: Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. nicolargo.
+Description: GoGlances an Eye on your system.
 Section: Utilities
+Depends: python3, zsh
 Icon: file:///var/jb/usr/local/goglances/icon.png
-Filename: debs/com.crossdarkrix.goglances_1.0.0_iphoneos-arm64e.deb
-Size: 4717000
-MD5sum: 54d8ac536ef2dacf95f8a0412efce5e8
-SHA1: 2332db040d25afcc522382f52cf97697daf367e0
-SHA256: dc66e74271a97fd97fdda35ce7cb14863272fbe7ebdcbf2c6668f87cde9955e0
+Filename: debs/com.crossdarkrix.goglances_1.0.1_iphoneos-arm64e.deb
+Size: 4716964
+MD5sum: 75f96abf65bf960aa8c75ebb4c8637f8
+SHA1: c3ff55949ac6d3cff181512779078b8b97d8f40b
+SHA256: d6003df6c8f8405d62b5945c5f17a550add5b7271ebcff59e6b63212204d8401
 
 Package: com.crossdarkrix.nodejs
 Name: Node.js 18
