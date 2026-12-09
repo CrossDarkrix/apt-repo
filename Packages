@@ -68,63 +68,63 @@ SHA256: cafa18c42d78f3e47bcbf66fd742d1e6b50711a03fed5b6f8ed15a4fa8b6f003
 
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (rootless)
-Version: 1.0.3
+Version: 1.0.5
 Architecture: iphoneos-arm64
 Maintainer: CrossDarkrix
 Description: receive Airplay to iOS
 Section: Networking
 Depends: python3, zsh
 Icon: file:///var/jb/usr/local/airplay-ios/icon.png
-Filename: debs/com.crossdarkrix.airplay_1.0.3_iphoneos-arm64.deb
-Size: 1499704
-MD5sum: 3314456b6db7c2fc37e223c91efe6c6c
-SHA1: 6a9ccc987e7b5e4b39ab5b532903d18b4809b027
-SHA256: 97a67336cca9722cd95c5d3b8d47b3512d866e966cc28173d9ef0d8ac6866d43
+Filename: debs/com.crossdarkrix.airplay_1.0.5_iphoneos-arm64.deb
+Size: 1499724
+MD5sum: bde40e76d48b473c19fb7ec63fe0a947
+SHA1: 2ad2d088e0d3766c78d96c50fe76a12837d8ae59
+SHA256: 4a71cb78a44a1723649ef8bf2c0d1cd5b412aa7807cc38979d66ae7222f1a54d
 
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (roothide)
-Version: 1.0.3
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: CrossDarkrix
 Description: receive Airplay to iOS
 Section: Networking
 Depends: python3, zsh
 Icon: file:///var/jb/usr/local/airplay-ios/icon.png
-Filename: debs/com.crossdarkrix.airplay_1.0.3_iphoneos-arm64e.deb
-Size: 1499704
-MD5sum: b3e66f57aeb93864b15b14a112f33c7f
-SHA1: 448ce8f43ad7a835c0dcec3ee44303b24b0c02de
-SHA256: 7b6831b63289b68de85aee21020ce0c4dc000a1b7e0ee715e9fc9ea05e36ab0f
+Filename: debs/com.crossdarkrix.airplay_1.0.5_iphoneos-arm64e.deb
+Size: 1499724
+MD5sum: 8c43374ec6575d98f89180cc71f875bf
+SHA1: 4919a74ea52f53cbe4f64dcd5b3c055b1ffd80d7
+SHA256: 0829cd8bd4173878ccfc9f36923029e1bfae025e4367d83040b4b70010bccc7d
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (rootless)
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm64
 Maintainer: CrossDarkrix
 Description: GoGlances an Eye on your system.
 Section: Utilities
 Depends: python3, zsh
 Icon: file:///var/jb/usr/local/goglances/icon.png
-Filename: debs/com.crossdarkrix.goglances_1.0.2_iphoneos-arm64.deb
-Size: 4716960
-MD5sum: 7b21b6e07bc72b8583bac01d51aa2069
-SHA1: cf0c019621af6e874d97e7f5ac5bbd61d2bf25e8
-SHA256: 3e2ab61621738a7aeea282327b403be86a354c9daede46f9e5252f873c1a1bcc
+Filename: debs/com.crossdarkrix.goglances_1.0.3_iphoneos-arm64.deb
+Size: 4716976
+MD5sum: 17beda6b4168776a735435f048c70c5d
+SHA1: 29137d0b9af01d1d15b157f2e7110e908cce4c5b
+SHA256: b8f8890aa3db75168b1a22910d2e437316c6a143581875883c9460d655d6e1b8
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (roothide)
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm64e
 Maintainer: CrossDarkrix
 Description: GoGlances an Eye on your system.
 Section: Utilities
 Depends: python3, zsh
 Icon: file:///var/jb/usr/local/goglances/icon.png
-Filename: debs/com.crossdarkrix.goglances_1.0.2_iphoneos-arm64e.deb
-Size: 4716964
-MD5sum: 124187bcc5bf0dc61ece473a5664eed0
-SHA1: c238c73e9fd62e472445b2c0c62f9e228a81bec4
-SHA256: 59dc7d3661eaae014b921dc4a804b5171462fde4b8527d3fa120e903398b853c
+Filename: debs/com.crossdarkrix.goglances_1.0.3_iphoneos-arm64e.deb
+Size: 4716980
+MD5sum: ab4bcdfa80ee89db1ac2c59cec7e11b1
+SHA1: 42e6433d685c44210e23963319c65512d096c968
+SHA256: c382f3dcf282911cd957cd6a3f842afa12b97088ec60a45111c8fccf9cfafc0a
 
 Package: com.crossdarkrix.nodejs
 Name: Node.js 18
