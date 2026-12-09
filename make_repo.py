@@ -321,7 +321,7 @@ def build_index_html(stanzas):
     sileo_link = "sileo://source/" + REPO_URL
     zebra_link = "zbra://sources/add/" + REPO_URL
     return """<!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -337,15 +337,15 @@ code {{ background: #eee; padding: 0.1em 0.4em; }}
 </head>
 <body>
 <h1>CrossDarkrix APT Repository</h1>
-<p>CrossDarkrix が公開している脱獄 iOS 向けパッケージの
-APT リポジトリ (Sileo / Zebra 用) です。</p>
-<h2>リポジトリの追加方法</h2>
-<p>Sileo または Zebra のソース追加で、次の URL を入力してください。</p>
+<p>An APT repository of packages for jailbroken iOS, published by
+CrossDarkrix (for Sileo / Zebra).</p>
+<h2>How to add this repository</h2>
+<p>Add the following URL as a source in Sileo or Zebra.</p>
 <p><code>{url}</code></p>
-<p><a href="{sileo}">Sileo で追加</a> /
-<a href="{zebra}">Zebra で追加</a></p>
-<p>このリポジトリは署名なし (Release.gpg なし) で公開されています。</p>
-<h2>パッケージ一覧</h2>
+<p><a href="{sileo}">Add in Sileo</a> /
+<a href="{zebra}">Add in Zebra</a></p>
+<p>This repository is published unsigned (no Release.gpg).</p>
+<h2>Packages</h2>
 <table>
 <tr><th>Package</th><th>Name</th><th>Version</th><th>Architecture</th>
 <th>Size</th><th>Description</th></tr>
