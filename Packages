@@ -170,38 +170,8 @@ MD5sum: d735c04047df7eb048b4b2c330a1f9a7
 SHA1: d8468a0f33da8fe8a01d31ea5c06f54b6447e0c8
 SHA256: 6ee19f28019c369e3c47f2d4dad6c68033a637599f0629b5634192e968f08379
 
-Package: com.fiore.trolldecrypt
-Name: TrollDecrypt
-Description: Decrypt iOS apps with TrollStore
-Maintainer: fiore
-Author: fiore
-Section: Applications
-Architecture: iphoneos-arm64
-Version: 1.2.4
-Installed-Size: 4156
-Filename: debs/com.fiore.trolldecrypt_1.2.4_iphoneos-arm64.deb
-Size: 3249058
-MD5sum: 021db835ba866b021d7d15ea1c52d81f
-SHA1: 808d3bc603d2416fc2a2a227fa759908a30260a1
-SHA256: 3faeb16588b5a71c44e37e1fc421942fdfbecac96a97e6a6561b3ae1ce10524a
-
-Package: com.fiore.trolldecrypt
-Name: TrollDecrypt (RootHide)
-Description: Decrypt iOS apps with TrollStore
-Maintainer: fiore
-Author: fiore
-Section: Applications
-Architecture: iphoneos-arm64e
-Version: 1.2.4
-Installed-Size: 4156
-Filename: debs/com.fiore.trolldecrypt_1.2.4_iphoneos-arm64e.deb
-Size: 3249792
-MD5sum: 7028d5f04d10e49bfbc726c223ce5c26
-SHA1: 50d2311a85313b66ce11e3cd8c3335e68bacf8a1
-SHA256: 6fe8f090bc714d71d654e71cda2695269d4c8882f9f7e252294cb7620f867542
-
 Package: net.angelxwind.airspeaker-arm64
-Name: AirSpeaker(arm64)
+Name: AirSpeaker (Rootless)
 Description: Use your iOS device as an AirPlay speaker!
 Section: Utilities
 Depends: preferenceloader
@@ -213,16 +183,16 @@ Homepage: https://cydia.akemi.ai/
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
 Maintainer: Karen/あけみ <karen@akemi.ai>
 Icon: file:///var/jb/Library/KarenRepoIcons/net.angelxwind.airspeaker.png
-Version: 9.9.9
+Version: 10.0.0
 Installed-Size: 5696
-Filename: debs/net.angelxwind.airspeaker-arm64_9.9.9_iphoneos-arm64.deb
-Size: 3126180
-MD5sum: 81f039f7718f2b51eb947c0516947cfb
-SHA1: fcd8f78f142768a16392b7e900724ea2b06600f5
-SHA256: 7f1ac0ea1d3b3a062e5b415e6864500fe6f5c3c4aecc86330041cf321bf4da8e
+Filename: debs/net.angelxwind.airspeaker-arm64_10.0.0_iphoneos-arm64.deb
+Size: 3126460
+MD5sum: fc1e480b3874f1fb4a1c400598d5ee41
+SHA1: c9063e3b2707ad1e4f1e3406aee31a6918cb7b44
+SHA256: ef90c9f430eb7e14b4f07d001891f7a9d3ed9bc88f1340def912b37173052cf9
 
-Package: net.angelxwind.airspeaker-roothide
-Name: AirSpeaker(RootHide)
+Package: net.angelxwind.airspeaker-arm64
+Name: AirSpeaker (RootHide)
 Description: Use your iOS device as an AirPlay speaker!
 Section: Utilities
 Depends: preferenceloader
@@ -233,12 +203,12 @@ Author: Karen/あけみ <karen@akemi.ai>
 Homepage: https://cydia.akemi.ai/
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
 Maintainer: Karen/あけみ <karen@akemi.ai>
-Icon: file:///Library/KarenRepoIcons/net.angelxwind.airspeaker.png
-Version: 9.9.9
+Icon: file:///var/jb/Library/KarenRepoIcons/net.angelxwind.airspeaker.png
+Version: 10.0.0
 Installed-Size: 5696
-Filename: debs/net.angelxwind.airspeaker-roothide_9.9.9_iphoneos-arm64e.deb
-Size: 3126232
-MD5sum: 73dbfad31302d17b26cf8d655c91061f
-SHA1: 18b20ea17c963d7a299fd9b49f50c2d8e2f1dcf2
-SHA256: f5d1191b8b152b0e717cbba87567b66295613bbbdaf87393c420acd8d6fab219
+Filename: debs/net.angelxwind.airspeaker-arm64_10.0.0_iphoneos-arm64e.deb
+Size: 3126464
+MD5sum: ebb36bf33faa0966cbb0109ddba6d6c9
+SHA1: 084e4b17a536696c7923bf955fd221978c88e466
+SHA256: f9ccbd0708f1fbbcbd4cc98c78b537ae231804bbb2e3df9d621bc9b40632ff9c
 
