@@ -2,19 +2,19 @@ Origin: CrossDarkrix
 Label: CrossDarkrix
 Suite: stable
 Codename: stable
-Date: Tue, 08 Dec 2026 15:31:10 GMT
+Date: Wed, 09 Dec 2026 02:56:59 GMT
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
 Description: CrossDarkrix personal APT repository for jailbroken iOS
 MD5Sum:
- 39c2665fe1bba2beaa9435ebf542b14e     8780 Packages
- ce68df3ba5d55169c56695b97060042e     2718 Packages.gz
- a3a5e4d5cd3f077eea010575958d0e6a     2951 Packages.bz2
+ 6066032b5a89e01ffc6c9a28d3dc63b5     8808 Packages
+ 409f1b3fa4f61b5a1122398c4201a20a     2721 Packages.gz
+ 51c4fcf6e1536071f812b8d6200f3af6     2965 Packages.bz2
 SHA1:
- a3fd261a35e13300f340eb88c8f7a4fc6e362695     8780 Packages
- e0e27538723a0e80afa532403267e3c3da007321     2718 Packages.gz
- 73ba96e4e8174bb964a409473abc027c6c911fbf     2951 Packages.bz2
+ 21d2b37c537224d83fb08772c852c695073f6700     8808 Packages
+ 6ebd10235b68a45bedb08c46f1869dbc4fca3f91     2721 Packages.gz
+ aff56144a289497f219c32df86898b64f8bb8d05     2965 Packages.bz2
 SHA256:
- 13b9208fbb95f662e8d19b99f6bae4b58dc0f624c976b1739e5105ba56590e3b     8780 Packages
- 5e2c4a4b7b3a6cafa182e65742a33f017bbe3ea04e2f6837b3d355ee5505d41b     2718 Packages.gz
- 9b91c45adcfc57c0cc272fd3732e7b88999d1e22a04c04c17922d4326881d7cc     2951 Packages.bz2
+ 2db7198a556fe4479b5c55ba378d1f0481310437331f70a1ca9d4e423b6a5673     8808 Packages
+ b3714f6e58599258b9b325826fda8dbd3573a6d6dfd536e3fbe0e9610bb0f055     2721 Packages.gz
+ 660df83a83d743c30be6986ea62c9ffdc153c50388baa5f9d0b81eebfa0b2506     2965 Packages.bz2

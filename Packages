@@ -41,12 +41,12 @@ Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
 Icon: file:///var/jb/opt/ADG/com.crossdarkrix.adguard.png
 Version: 2.1.1.0-b.2
-Depends: python3, zsh
+Depends: python3, zsh, network-cmds
 Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64.deb
-Size: 18305824
-MD5sum: 284c5cae6d00d0f7791a9e9cf01132d9
-SHA1: 07cb4730d3faaf904458eb493fb62d1c5cf6e1f8
-SHA256: 6626ce7214eecf8af7cefe0a0355aacbcc8431396a38dbf596f92e94740051bd
+Size: 18306692
+MD5sum: eb1abb15fb8a875700fc4eaa6fd6416a
+SHA1: cae355161c3d402a5497130f807c7810c1d5fc4b
+SHA256: 10e4c7535e2c5943aa40661263be60440a2bb23139279f44a0b38b8f62ab1740
 
 Package: com.crossdarkrix.adguardhome
 Name: AdGuardHome (roothide)
@@ -59,12 +59,12 @@ Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
 Icon: file:///var/jb/opt/ADG/com.crossdarkrix.adguard.png
 Version: 2.1.1.0-b.2
-Depends: python3, zsh
+Depends: python3, zsh, network-cmds
 Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64e.deb
-Size: 18310672
-MD5sum: af75ac1e306f8979a15ec5be72c07044
-SHA1: fe4cbaf4919818ee7f698cf12ddea26d1168dd56
-SHA256: c3e584c8460820089fc07f5ad33296e0c152bba649eeba3a5e0c361cc6576350
+Size: 18307748
+MD5sum: 0f99928952216050d6898b03315797be
+SHA1: 15ebf236caa7f025f6f031274e5d60919f903729
+SHA256: cafa18c42d78f3e47bcbf66fd742d1e6b50711a03fed5b6f8ed15a4fa8b6f003
 
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (rootless)
