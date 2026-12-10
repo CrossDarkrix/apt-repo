@@ -31,6 +31,24 @@ SHA1: 288fce069c385d7f6d916ca1e969d70228a6f188
 SHA256: 2c0f5265bb826b0f1d15d04b133c37377f4cff0d1b2a95d00b98e6972d61e986
 
 Package: com.crossdarkrix.adguardhome
+Name: AdGuardHome (rootful)
+Description: Network-wide ads & trackers blocking DNS server
+Section: Utilities
+Architecture: iphoneos-arm
+Author: CrossDarkrix <crossdark1111@boxfi.uk>
+Homepage: https://crossdarkrix.f5.si/
+Depiction: https://crossdarkrix.f5.si/guard.png
+Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
+Icon: file:///opt/ADG/com.crossdarkrix.adguard.png
+Version: 2.1.1.0-b.2
+Depends: python3, zsh, network-cmds
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm.deb
+Size: 18306508
+MD5sum: 36abe7907d8d156ebe172e3f11cc688a
+SHA1: d5d09811ef685d9cdd1143718dd34d5d2021e782
+SHA256: 7e067e10ae14ba831b1d812b323546c6259d529a7eb3e2609ca19917b3504718
+
+Package: com.crossdarkrix.adguardhome
 Name: AdGuardHome (rootless)
 Description: Network-wide ads & trackers blocking DNS server
 Section: Utilities
