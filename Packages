@@ -120,7 +120,7 @@ SHA256: 1649f02c1f10b8d916d2110ae0fcf8d30ead706d92ef983017078d046cf500c4
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (rootless)
-Version: 1.0.7
+Version: 1.0.8
 Architecture: iphoneos-arm64
 Maintainer: CrossDarkrix
 Description: A lightweight Glances-like system monitor written in Go. Serves a Web UI and a JSON API (/api/metrics) on port 61208: CPU, memory, swap, disks, network, and per-process CPU/RSS/disk writes.
@@ -128,15 +128,15 @@ Section: Utilities
 Depends: python3, zsh
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.goglances.png
 Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.goglances.html
-Filename: debs/com.crossdarkrix.goglances_1.0.7_iphoneos-arm64.deb
+Filename: debs/com.crossdarkrix.goglances_1.0.8_iphoneos-arm64.deb
 Size: 4716280
-MD5sum: f9d6d0cea294694ae26fa8c10b91ac7b
-SHA1: ba0a07f8b312716626865b20c20150d77a1ce93b
-SHA256: 59ff0a0d471a5fb934f9a12b524ce7162f411308aef59812257fa20bcda6e043
+MD5sum: 9cba7c6ea0c8916f21046541e4f56f57
+SHA1: 338f0575b8aa0dd2210752d7509c83825455bd0c
+SHA256: fcc012cf5f60ec4d34bd4e7d40b718bd0aa48bf7f6fdf73d040db45cdf4afa58
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (roothide)
-Version: 1.0.7
+Version: 1.0.8
 Architecture: iphoneos-arm64e
 Maintainer: CrossDarkrix
 Description: A lightweight Glances-like system monitor written in Go. Serves a Web UI and a JSON API (/api/metrics) on port 61208: CPU, memory, swap, disks, network, and per-process CPU/RSS/disk writes.
@@ -144,11 +144,11 @@ Section: Utilities
 Depends: python3, zsh
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.goglances.png
 Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.goglances.html
-Filename: debs/com.crossdarkrix.goglances_1.0.7_iphoneos-arm64e.deb
-Size: 4716280
-MD5sum: a60ab39c9e599d6a4d6b78edb9131f20
-SHA1: 2ba77a1a9dbbc496f941fe0c6ffa2c0825cc22e5
-SHA256: 82536fa47c7034759938ef928def8292f4de4d5c629a66f372d8a88ecd11b5ae
+Filename: debs/com.crossdarkrix.goglances_1.0.8_iphoneos-arm64e.deb
+Size: 4716284
+MD5sum: c2279df2723e0f54612073ed3759317d
+SHA1: e9e0af127f0f7f3cf8ce8553c74a22d2bcadf6fc
+SHA256: 9aa92dbaa8ab17e5a51ed9c39301298688949ebc6e561ca3afee87c632d8bc40
 
 Package: com.crossdarkrix.nodejs
 Name: Node.js 18
