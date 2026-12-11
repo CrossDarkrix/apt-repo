@@ -29,6 +29,7 @@ import hashlib
 import html
 import io
 import json
+import lzma
 import os
 import tarfile
 import time
@@ -104,6 +105,10 @@ def _tar_member(members, prefix):
         if base.startswith(prefix + ".tar."):
             ext = base.rsplit(".", 1)[-1]
             modes = {"gz": "r:gz", "xz": "r:xz", "bz2": "r:bz2"}
+            if ext == "lzma":
+                # 旧式 LZMA1 (.lzma) は tarfile が直接読めないので
+                # 先に展開して素の tar として返す
+                return lzma.decompress(body, format=lzma.FORMAT_ALONE), "r:"
             if ext not in modes:
                 raise ValueError("未対応の {} 形式です: {}".format(prefix, base))
             return body, modes[ext]
@@ -307,7 +312,12 @@ def collect_stanzas():
         if icon_field.startswith(("http://", "https://")):
             info["icon_url"] = icon_field
         elif pkg:
-            png = deb_icon_png(data, icon_field)
+            try:
+                png = deb_icon_png(data, icon_field)
+            except Exception:
+                # アイコンは飾りなので、読めない deb があっても
+                # メタデータ生成全体は止めない
+                png = None
             icon_rel = "icons/" + pkg + ".png"
             icon_path = os.path.join(ROOT, icon_rel)
             if png is not None:
