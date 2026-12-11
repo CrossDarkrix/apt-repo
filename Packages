@@ -88,7 +88,7 @@ SHA256: cafa18c42d78f3e47bcbf66fd742d1e6b50711a03fed5b6f8ed15a4fa8b6f003
 
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (rootless)
-Version: 1.0.5
+Version: 1.0.6
 Architecture: iphoneos-arm64
 Maintainer: CrossDarkrix
 Description: receive Airplay to iOS
@@ -96,15 +96,15 @@ Section: Networking
 Depends: python3, zsh
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.airplay.png
 Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.airplay.html
-Filename: debs/com.crossdarkrix.airplay_1.0.5_iphoneos-arm64.deb
-Size: 1499724
-MD5sum: bde40e76d48b473c19fb7ec63fe0a947
-SHA1: 2ad2d088e0d3766c78d96c50fe76a12837d8ae59
-SHA256: 4a71cb78a44a1723649ef8bf2c0d1cd5b412aa7807cc38979d66ae7222f1a54d
+Filename: debs/com.crossdarkrix.airplay_1.0.6_iphoneos-arm64.deb
+Size: 1499708
+MD5sum: 29d7c2a252613965a5e4085cdd2dec11
+SHA1: 72a0ab9691fae1abc3680d27bed37c085943e534
+SHA256: e64597cfcc074d2f30be11d280581110528adba3a9049cb2809941342ebff304
 
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (roothide)
-Version: 1.0.5
+Version: 1.0.6
 Architecture: iphoneos-arm64e
 Maintainer: CrossDarkrix
 Description: receive Airplay to iOS
@@ -112,11 +112,11 @@ Section: Networking
 Depends: python3, zsh
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.airplay.png
 Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.airplay.html
-Filename: debs/com.crossdarkrix.airplay_1.0.5_iphoneos-arm64e.deb
-Size: 1499724
-MD5sum: 8c43374ec6575d98f89180cc71f875bf
-SHA1: 4919a74ea52f53cbe4f64dcd5b3c055b1ffd80d7
-SHA256: 0829cd8bd4173878ccfc9f36923029e1bfae025e4367d83040b4b70010bccc7d
+Filename: debs/com.crossdarkrix.airplay_1.0.6_iphoneos-arm64e.deb
+Size: 1499708
+MD5sum: 0c9872353373306c531f4e5a218015fb
+SHA1: c1fa2163399f6b048a615642c09b72ddfe6022e5
+SHA256: fef203f109661a1c287b4028c7c094d5de51a4313e220c8ba0cbfaa30b62644d
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (rootless)
