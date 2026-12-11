@@ -9,6 +9,7 @@ Tag: role::hacker
 Architecture: iphoneos-arm64
 Version: 0.0.1-4+debug
 Installed-Size: 108
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.ariweinstein.pbtools.html
 Filename: debs/com.ariweinstein.pbtools_0.0.1-4+debug_iphoneos-arm64.deb
 Size: 5546
 MD5sum: 785c44c4f788b0446c02ad15a550dac1
@@ -24,6 +25,7 @@ Author: AriX
 Section: System
 Architecture: iphoneos-arm64e
 Version: 0.0.1-4+debug
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.ariweinstein.pbtools.html
 Filename: debs/com.ariweinstein.pbtools_0.0.1-4+debug_iphoneos-arm64e.deb
 Size: 5440
 MD5sum: f8dc8b01be2203a7720e76ff5da99aa4
@@ -39,7 +41,7 @@ Author: CrossDarkrix <crossdark1111@boxfi.uk>
 Homepage: https://crossdarkrix.f5.si/
 Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
-Icon: file:///opt/ADG/com.crossdarkrix.adguard.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
 Version: 2.1.1.0-b.2
 Depends: python3, zsh, network-cmds
 Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm.deb
@@ -57,7 +59,7 @@ Author: CrossDarkrix <crossdark1111@boxfi.uk>
 Homepage: https://crossdarkrix.f5.si/
 Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
-Icon: file:///var/jb/opt/ADG/com.crossdarkrix.adguard.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
 Version: 2.1.1.0-b.2
 Depends: python3, zsh, network-cmds
 Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64.deb
@@ -75,7 +77,7 @@ Author: CrossDarkrix <crossdark1111@boxfi.uk>
 Homepage: https://crossdarkrix.f5.si/
 Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
-Icon: file:///var/jb/opt/ADG/com.crossdarkrix.adguard.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
 Version: 2.1.1.0-b.2
 Depends: python3, zsh, network-cmds
 Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64e.deb
@@ -92,7 +94,8 @@ Maintainer: CrossDarkrix
 Description: receive Airplay to iOS
 Section: Networking
 Depends: python3, zsh
-Icon: file:///var/jb/usr/local/airplay-ios/icon.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.airplay.png
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.airplay.html
 Filename: debs/com.crossdarkrix.airplay_1.0.5_iphoneos-arm64.deb
 Size: 1499724
 MD5sum: bde40e76d48b473c19fb7ec63fe0a947
@@ -107,7 +110,8 @@ Maintainer: CrossDarkrix
 Description: receive Airplay to iOS
 Section: Networking
 Depends: python3, zsh
-Icon: file:///var/jb/usr/local/airplay-ios/icon.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.airplay.png
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.airplay.html
 Filename: debs/com.crossdarkrix.airplay_1.0.5_iphoneos-arm64e.deb
 Size: 1499724
 MD5sum: 8c43374ec6575d98f89180cc71f875bf
@@ -116,33 +120,35 @@ SHA256: 0829cd8bd4173878ccfc9f36923029e1bfae025e4367d83040b4b70010bccc7d
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (rootless)
-Version: 1.0.3
+Version: 1.0.5
 Architecture: iphoneos-arm64
 Maintainer: CrossDarkrix
-Description: GoGlances an Eye on your system.
+Description: A lightweight Glances-like system monitor written in Go. Serves a Web UI and a JSON API (/api/metrics) on port 61208: CPU, memory, swap, disks, network, and per-process CPU/RSS/disk writes.
 Section: Utilities
 Depends: python3, zsh
-Icon: file:///var/jb/usr/local/goglances/icon.png
-Filename: debs/com.crossdarkrix.goglances_1.0.3_iphoneos-arm64.deb
-Size: 4716976
-MD5sum: 17beda6b4168776a735435f048c70c5d
-SHA1: 29137d0b9af01d1d15b157f2e7110e908cce4c5b
-SHA256: b8f8890aa3db75168b1a22910d2e437316c6a143581875883c9460d655d6e1b8
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.goglances.png
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.goglances.html
+Filename: debs/com.crossdarkrix.goglances_1.0.5_iphoneos-arm64.deb
+Size: 4716304
+MD5sum: 6f7a325d6c78308ce75a82fd0a9e8dd8
+SHA1: 16324b52b4aab6c2dd240aaddad5cbb7b82de1cb
+SHA256: 7a372e6ee6ff79c54b421472f918e72ce9f80530d8ba266fd5ac493d6113fd02
 
 Package: com.crossdarkrix.goglances
 Name: GoGlances (roothide)
-Version: 1.0.3
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: CrossDarkrix
-Description: GoGlances an Eye on your system.
+Description: A lightweight Glances-like system monitor written in Go. Serves a Web UI and a JSON API (/api/metrics) on port 61208: CPU, memory, swap, disks, network, and per-process CPU/RSS/disk writes.
 Section: Utilities
 Depends: python3, zsh
-Icon: file:///var/jb/usr/local/goglances/icon.png
-Filename: debs/com.crossdarkrix.goglances_1.0.3_iphoneos-arm64e.deb
-Size: 4716980
-MD5sum: ab4bcdfa80ee89db1ac2c59cec7e11b1
-SHA1: 42e6433d685c44210e23963319c65512d096c968
-SHA256: c382f3dcf282911cd957cd6a3f842afa12b97088ec60a45111c8fccf9cfafc0a
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.goglances.png
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.goglances.html
+Filename: debs/com.crossdarkrix.goglances_1.0.5_iphoneos-arm64e.deb
+Size: 4716304
+MD5sum: 44ea1867c6ab8cf8d32abdd85446f681
+SHA1: 626ed82fa9b736d619062363e6cd1e823cad931b
+SHA256: 1fdaed9dbc45bc13cb40642408c6bf122e7847f490699007fba7ab9dfdf358a2
 
 Package: com.crossdarkrix.nodejs
 Name: Node.js 18
@@ -161,7 +167,7 @@ Tag: purpose::console, role::developer
 Homepage: https://nodejs.org
 Depiction: https://github.com/imcynic/nodejs-ios
 SileoDepiction: https://github.com/imcynic/nodejs-ios
-Icon: file:///var/jb/usr/local/lib/nodejs/node.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.nodejs.png
 Filename: debs/com.crossdarkrix.nodejs_18.20.4-11_iphoneos-arm64.deb
 Size: 12947012
 MD5sum: 7fafc107477756701095f5c744f8b794
@@ -185,7 +191,7 @@ Tag: purpose::console, role::developer
 Homepage: https://nodejs.org
 Depiction: https://github.com/imcynic/nodejs-ios
 SileoDepiction: https://github.com/imcynic/nodejs-ios
-Icon: file:///var/jb/usr/local/lib/nodejs/node.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.nodejs.png
 Filename: debs/com.crossdarkrix.nodejs_18.20.4-11_iphoneos-arm64e.deb
 Size: 12947420
 MD5sum: d735c04047df7eb048b4b2c330a1f9a7
@@ -204,7 +210,7 @@ Author: Karen/あけみ <karen@akemi.ai>
 Homepage: https://cydia.akemi.ai/
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
 Maintainer: Karen/あけみ <karen@akemi.ai>
-Icon: file:///var/jb/Library/KarenRepoIcons/net.angelxwind.airspeaker.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/net.angelxwind.airspeaker-arm64.png
 Version: 10.0.1
 Installed-Size: 5696
 Filename: debs/net.angelxwind.airspeaker-arm64_10.0.1_iphoneos-arm64.deb
@@ -225,7 +231,7 @@ Author: Karen/あけみ <karen@akemi.ai>
 Homepage: https://cydia.akemi.ai/
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
 Maintainer: Karen/あけみ <karen@akemi.ai>
-Icon: file:///var/jb/Library/KarenRepoIcons/net.angelxwind.airspeaker.png
+Icon: https://crossdarkrix.github.io/apt-repo/icons/net.angelxwind.airspeaker-arm64.png
 Version: 10.0.1
 Installed-Size: 5696
 Filename: debs/net.angelxwind.airspeaker-arm64_10.0.1_iphoneos-arm64e.deb
