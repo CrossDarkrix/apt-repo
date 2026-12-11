@@ -31,6 +31,7 @@ import io
 import json
 import lzma
 import os
+import re
 import tarfile
 import time
 
@@ -530,6 +531,10 @@ def build_package_page(pkg, entries, extra):
     """
     latest = entries[-1]
     name = latest.get("name") or pkg
+    # 紹介ページは全形式共通なので、名前末尾の (rootless) 等は外す
+    # (一覧ページの行は deb ごとなのでそちらは残す)
+    name = re.sub(r"\s*\((rootless|roothide|rootful)\)\s*$", "",
+                  name, flags=re.IGNORECASE)
     author = latest.get("author") or latest.get("maintainer", "")
     section = latest.get("section", "")
     homepage = extra.get("homepage") or latest.get("homepage", "")
