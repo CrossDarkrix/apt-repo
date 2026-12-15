@@ -198,6 +198,23 @@ MD5sum: d735c04047df7eb048b4b2c330a1f9a7
 SHA1: d8468a0f33da8fe8a01d31ea5c06f54b6447e0c8
 SHA256: 6ee19f28019c369e3c47f2d4dad6c68033a637599f0629b5634192e968f08379
 
+Package: com.crossdarkrix.sshdog
+Name: sshdog (rootless)
+Description: password: alpine
+Section: Utilities
+Architecture: iphoneos-arm64
+Author: CrossDarkrix
+Homepage: https://crossdarkrix.f5.si/
+Maintainer: CrossDarkrix
+Version: 1.1.0
+Depends: python3, zsh
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.sshdog.html
+Filename: debs/sshdog.deb
+Size: 1381432
+MD5sum: 92160c744cb7e9b5293dc094b7bdfc8b
+SHA1: d3fc7a11172141ad8883f57d6a7628f57a4c1ff3
+SHA256: 05b40f25a1ab6aab1578bd4673586931a9952121112ed5527137ca8a2279208a
+
 Package: net.angelxwind.airspeaker-arm64
 Name: AirSpeaker (Rootless)
 Description: Use your iOS device as an AirPlay speaker!
