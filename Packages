@@ -240,3 +240,41 @@ MD5sum: 8b67c7d2307534e34fe49f3d7c11b2e2
 SHA1: f46b1efb17e1848c194eed1222039e7bd9ffbde2
 SHA256: 460815ef09dad94bbc64e2ab88cc2a002e6838e900d84433cc1ee3bc2f2141bc
 
+Package: preferenceloader
+Name: PreferenceLoader
+Description: A MobileSubstrate-based utility that allows developers to add entries to the Settings application
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Author: Dustin Howett <dustin@howett.net>
+Section: System
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
+Architecture: iphoneos-arm64e
+Version: 2.3.4
+Installed-Size: 436
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/preferenceloader.html
+Filename: debs/preferenceloader_2.3.4_roothide.deb
+Size: 42544
+MD5sum: 7bb2827ca8bb718a124c40c1d733cb94
+SHA1: da25aae2a16958a5cae096efe46c85a0765fa18a
+SHA256: c3c63573f21c861562e495b92ebce220fccb9d3c5c166b23313dc00b6e6cc01b
+
+Package: preferenceloader
+Name: PreferenceLoader
+Description: A MobileSubstrate-based utility that allows developers to add entries to the Settings application
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Author: Dustin Howett <dustin@howett.net>
+Section: System
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
+Architecture: iphoneos-arm64
+Version: 2.3.4
+Installed-Size: 452
+Depiction: https://crossdarkrix.github.io/apt-repo/packages/preferenceloader.html
+Filename: debs/preferenceloader_2.3.4_rootless.deb
+Size: 44718
+MD5sum: dc1954d9389972f85abfb333271f26b1
+SHA1: c0e4dd8cdc783392735a44e9d67c5d325023253c
+SHA256: d54988eff216bafb6e231e8f7c65182524131447ca8eaf79ef95210811ca6f62
+
