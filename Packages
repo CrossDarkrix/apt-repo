@@ -42,13 +42,13 @@ Homepage: https://crossdarkrix.f5.si/
 Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
-Version: 2.1.1.0-b.2
+Version: 2.1.1.0-b.3
 Depends: python3, zsh, network-cmds
-Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm.deb
-Size: 18306508
-MD5sum: 36abe7907d8d156ebe172e3f11cc688a
-SHA1: d5d09811ef685d9cdd1143718dd34d5d2021e782
-SHA256: 7e067e10ae14ba831b1d812b323546c6259d529a7eb3e2609ca19917b3504718
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm.deb
+Size: 18363200
+MD5sum: bd8c4423aa8c23b0a1cb82a7f478734a
+SHA1: ebeba975e3b8ccd3e419281a6b047d9535c73816
+SHA256: 2b19159515aa5b6ae4d7b663aae360c056925d7ec6fc76092f0faa7d5347a489
 
 Package: com.crossdarkrix.adguardhome
 Name: AdGuardHome (rootless)
@@ -60,13 +60,13 @@ Homepage: https://crossdarkrix.f5.si/
 Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
-Version: 2.1.1.0-b.2
+Version: 2.1.1.0-b.3
 Depends: python3, zsh, network-cmds
-Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64.deb
-Size: 18306692
-MD5sum: eb1abb15fb8a875700fc4eaa6fd6416a
-SHA1: cae355161c3d402a5497130f807c7810c1d5fc4b
-SHA256: 10e4c7535e2c5943aa40661263be60440a2bb23139279f44a0b38b8f62ab1740
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm64.deb
+Size: 18363236
+MD5sum: b8346e231fcde19775a2767a2cd6f362
+SHA1: 85f7d37709c573f49e47af814b3134838f87fbc8
+SHA256: 5454fd43af5e3fd3b1aeb3bd7661ca064840a63ce49b74bb82a5a8061dde47c8
 
 Package: com.crossdarkrix.adguardhome
 Name: AdGuardHome (roothide)
@@ -78,13 +78,13 @@ Homepage: https://crossdarkrix.f5.si/
 Depiction: https://crossdarkrix.f5.si/guard.png
 Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
 Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
-Version: 2.1.1.0-b.2
+Version: 2.1.1.0-b.3
 Depends: python3, zsh, network-cmds
-Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.2_iphoneos-arm64e.deb
-Size: 18307748
-MD5sum: 0f99928952216050d6898b03315797be
-SHA1: 15ebf236caa7f025f6f031274e5d60919f903729
-SHA256: cafa18c42d78f3e47bcbf66fd742d1e6b50711a03fed5b6f8ed15a4fa8b6f003
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm64e.deb
+Size: 18363236
+MD5sum: e166b8c52875da2b8f06ef942809fa5b
+SHA1: 65e9dcbe606869ee3731081bedc3dd58cd086fcd
+SHA256: ec3bafd1cfef8778d56dd882f235c78fd5db371ad16580c293b6d242b630b4dc
 
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (rootless)
