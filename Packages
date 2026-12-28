@@ -16,76 +16,6 @@ MD5sum: 785c44c4f788b0446c02ad15a550dac1
 SHA1: 6f001dda09cee2d03bad846774f823117151c030
 SHA256: 8bcafcc4a71c1cd3724feafae3e92227344c774c22567c1644929c21497b8f6d
 
-Package: com.ariweinstein.pbtools
-Name: pbtools
-Depends: 
-Description: An awesome tool of some sort!!
-Maintainer: AriX
-Author: AriX
-Section: System
-Architecture: iphoneos-arm64e
-Version: 0.0.1-4+debug
-Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.ariweinstein.pbtools.html
-Filename: debs/com.ariweinstein.pbtools_0.0.1-4+debug_iphoneos-arm64e.deb
-Size: 5440
-MD5sum: f8dc8b01be2203a7720e76ff5da99aa4
-SHA1: 288fce069c385d7f6d916ca1e969d70228a6f188
-SHA256: 2c0f5265bb826b0f1d15d04b133c37377f4cff0d1b2a95d00b98e6972d61e986
-
-Package: com.crossdarkrix.adguardhome
-Name: AdGuardHome (rootful)
-Description: Network-wide ads & trackers blocking DNS server
-Section: Utilities
-Architecture: iphoneos-arm
-Author: CrossDarkrix <crossdark1111@boxfi.uk>
-Homepage: https://crossdarkrix.f5.si/
-Depiction: https://crossdarkrix.f5.si/guard.png
-Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
-Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
-Version: 2.1.1.0-b.3
-Depends: python3, zsh, network-cmds
-Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm.deb
-Size: 18404808
-MD5sum: fbd95a421f3e7eb14a36060083deb9b4
-SHA1: 9f2300ac92189464f66cd3465e92e62cf3ecfbb8
-SHA256: e2f38c6dd7cb4019c1437be6eb0f468af09e299b54ccfb6555ac34ed2fc3862e
-
-Package: com.crossdarkrix.adguardhome
-Name: AdGuardHome (rootless)
-Description: Network-wide ads & trackers blocking DNS server
-Section: Utilities
-Architecture: iphoneos-arm64
-Author: CrossDarkrix <crossdark1111@boxfi.uk>
-Homepage: https://crossdarkrix.f5.si/
-Depiction: https://crossdarkrix.f5.si/guard.png
-Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
-Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
-Version: 2.1.1.0-b.3
-Depends: python3, zsh, network-cmds
-Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm64.deb
-Size: 18406236
-MD5sum: 5ece2167575e71969eebd1ca85498d23
-SHA1: d8714e7a04a1c4ee27ba64de2df4105a7d4ac77a
-SHA256: 33b9cda96038e70750317434386a1cc468af1c572dd57a3f95fcdc99355d2fb9
-
-Package: com.crossdarkrix.adguardhome
-Name: AdGuardHome (roothide)
-Description: Network-wide ads & trackers blocking DNS server
-Section: Utilities
-Architecture: iphoneos-arm64e
-Author: CrossDarkrix <crossdark1111@boxfi.uk>
-Homepage: https://crossdarkrix.f5.si/
-Depiction: https://crossdarkrix.f5.si/guard.png
-Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
-Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
-Version: 2.1.1.0-b.3
-Depends: python3, zsh, network-cmds
-Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm64e.deb
-Size: 18406236
-MD5sum: ab636666c642af2c9ab9a14f66f83ad4
-SHA1: 5e3959f99724785e626089dae4e6d006af0e54cd
-SHA256: ce82ca23ecd1478da8551c7433e7410e97a5842c9d10206e1652b7095bfa8bc6
-
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (rootless)
 Version: 1.0.9
@@ -102,22 +32,6 @@ MD5sum: 33c7a03bb6c2ebc7b23f7f472a270f28
 SHA1: 3884088d89169e13c6bfaf70da6be8e9e922756c
 SHA256: 6354b6e989dbaf7f29ebd97d7d2e8ac008fe8386da174cf53da6478c5ed5bb56
 
-Package: com.crossdarkrix.airplay
-Name: Airplay Speaker (roothide)
-Version: 1.0.9
-Architecture: iphoneos-arm64e
-Maintainer: CrossDarkrix
-Description: receive Airplay to iOS
-Section: Networking
-Depends: python3, zsh
-Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.airplay.png
-Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.airplay.html
-Filename: debs/com.crossdarkrix.airplay_1.0.9_iphoneos-arm64e.deb
-Size: 1499712
-MD5sum: c17abdca3b0c12041e0583961ea7edf2
-SHA1: 7dc3e0fb3df9ca4b436ec47bebcdf47780fa3d36
-SHA256: 5bf2b06e341f74f5208b0c36481828326330f68f94076ac63cb56fbd45fdc200
-
 Package: com.crossdarkrix.goglances
 Name: GoGlances (rootless)
 Version: 1.0.10
@@ -133,22 +47,6 @@ Size: 4716308
 MD5sum: 2c09fa55eb4de3930dc9cc789cc09ea7
 SHA1: 80a0f5c9383aa07b2995b36bbdf4ef787a4b6e9a
 SHA256: 5785aedffa281e2caae1c9d47b1fe4a8164c5913a7ef16b947cdbf639414e624
-
-Package: com.crossdarkrix.goglances
-Name: GoGlances (roothide)
-Version: 1.0.10
-Architecture: iphoneos-arm64e
-Maintainer: CrossDarkrix
-Description: A lightweight Glances-like system monitor written in Go. Serves a Web UI and a JSON API (/api/metrics) on port 61208: CPU, memory, swap, disks, network, and per-process CPU/RSS/disk writes.
-Section: Utilities
-Depends: python3, zsh
-Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.goglances.png
-Depiction: https://crossdarkrix.github.io/apt-repo/packages/com.crossdarkrix.goglances.html
-Filename: debs/com.crossdarkrix.goglances_1.0.10_iphoneos-arm64e.deb
-Size: 4716308
-MD5sum: 39a480213a1386ea7ce162fb134f3a6d
-SHA1: 397678844864b70c886570c0d4658d65f2a77091
-SHA256: 0c414f64770cd0ae9e212e95ca734a56c8ff744a327862355175de8c217a8847
 
 Package: com.crossdarkrix.nodejs
 Name: Node.js 18
@@ -174,30 +72,6 @@ MD5sum: 7fafc107477756701095f5c744f8b794
 SHA1: a0b12cebaa3f1d052d10574123febe79a2717c44
 SHA256: 1bea2a676ece7e4150b1e34e3983130b47d4f9cb675ea97dcc5257b7d32c6816
 
-Package: com.crossdarkrix.nodejs
-Name: Node.js 18 (RootHide)
-Version: 18.20.4-11
-Architecture: iphoneos-arm64e
-Description: Node.js JavaScript runtime for iOS
- Node.js 18.20.4 compiled for jailbroken iOS devices.
- Includes V8 JavaScript engine with iOS-optimized flags.
- Perfect for running JavaScript applications, npm packages, and CLI tools.
-Maintainer: CrossDarkrix
-Author: imcynic
-Section: Development
-Depends: firmware (>= 15.0), zsh, ldid
-Provides: nodejs, node
-Tag: purpose::console, role::developer
-Homepage: https://nodejs.org
-Depiction: https://github.com/imcynic/nodejs-ios
-SileoDepiction: https://github.com/imcynic/nodejs-ios
-Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.nodejs.png
-Filename: debs/com.crossdarkrix.nodejs_18.20.4-11_iphoneos-arm64e.deb
-Size: 12947420
-MD5sum: d735c04047df7eb048b4b2c330a1f9a7
-SHA1: d8468a0f33da8fe8a01d31ea5c06f54b6447e0c8
-SHA256: 6ee19f28019c369e3c47f2d4dad6c68033a637599f0629b5634192e968f08379
-
 Package: net.angelxwind.airspeaker-arm64
 Name: AirSpeaker (Rootless)
 Description: Use your iOS device as an AirPlay speaker!
@@ -218,27 +92,6 @@ Size: 3126836
 MD5sum: 3c661a2dd258c579386b8346365e48c7
 SHA1: 61d1d523af05cc6762078616dc287f99e19de6f9
 SHA256: 63ec4eee6653aa4db8ad7d7ee8d5cc6e512ce252e73b684df2e7703e4eace506
-
-Package: net.angelxwind.airspeaker-arm64
-Name: AirSpeaker (RootHide)
-Description: Use your iOS device as an AirPlay speaker!
-Section: Utilities
-Depends: preferenceloader
-Conflicts: 
-Replaces: 
-Architecture: iphoneos-arm64e
-Author: Karen/あけみ <karen@akemi.ai>
-Homepage: https://cydia.akemi.ai/
-Depiction: https://cydia.akemi.ai/?page/net.angelxwind.airspeaker
-Maintainer: Karen/あけみ <karen@akemi.ai>
-Icon: https://crossdarkrix.github.io/apt-repo/icons/net.angelxwind.airspeaker-arm64.png
-Version: 10.0.2
-Installed-Size: 5696
-Filename: debs/net.angelxwind.airspeaker-arm64_10.0.2_iphoneos-arm64e.deb
-Size: 3126836
-MD5sum: a9e8341f60b16298043ec3854e04ddaa
-SHA1: aebeba79288d97000f7da6933df01594600e01c0
-SHA256: b9fbc71386278d358df3f2a9bc9179b158897f3ae3bf5909f765f80e316fb4a9
 
 Package: preferenceloader
 Name: PreferenceLoader
