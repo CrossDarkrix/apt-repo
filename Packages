@@ -16,6 +16,60 @@ MD5sum: 785c44c4f788b0446c02ad15a550dac1
 SHA1: 6f001dda09cee2d03bad846774f823117151c030
 SHA256: 8bcafcc4a71c1cd3724feafae3e92227344c774c22567c1644929c21497b8f6d
 
+Package: com.crossdarkrix.adguardhome
+Name: AdGuardHome (rootful)
+Description: Network-wide ads & trackers blocking DNS server
+Section: Utilities
+Architecture: iphoneos-arm
+Author: CrossDarkrix <crossdark1111@boxfi.uk>
+Homepage: https://crossdarkrix.f5.si/
+Depiction: https://crossdarkrix.f5.si/guard.png
+Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
+Version: 2.1.1.0-b.3
+Depends: python3, zsh, network-cmds
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm.deb
+Size: 18404900
+MD5sum: 20fb539c190c295e43081e10e5ea7587
+SHA1: dfab9e2566b571cee45e6db752730f39d3a88f27
+SHA256: 87844a5c509e34429cc1d10a9b344bd68ac0edbec63943ffba22c712358e610a
+
+Package: com.crossdarkrix.adguardhome
+Name: AdGuardHome (rootless)
+Description: Network-wide ads & trackers blocking DNS server
+Section: Utilities
+Architecture: iphoneos-arm64
+Author: CrossDarkrix <crossdark1111@boxfi.uk>
+Homepage: https://crossdarkrix.f5.si/
+Depiction: https://crossdarkrix.f5.si/guard.png
+Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
+Version: 2.1.1.0-b.3
+Depends: python3, zsh, network-cmds
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm64.deb
+Size: 18404768
+MD5sum: e91125f8ec192a2be4776348036f3f65
+SHA1: a6ff6c42bf0e995fc5dcf0b326c7d8bf0d9d83e9
+SHA256: 6d83c0a6d799c4b54cca374a58ade3f98858f7da4c6d543e10996db7ef9d9c5f
+
+Package: com.crossdarkrix.adguardhome
+Name: AdGuardHome (roothide)
+Description: Network-wide ads & trackers blocking DNS server
+Section: Utilities
+Architecture: iphoneos-arm64e
+Author: CrossDarkrix <crossdark1111@boxfi.uk>
+Homepage: https://crossdarkrix.f5.si/
+Depiction: https://crossdarkrix.f5.si/guard.png
+Maintainer: CrossDarkrix <crossdark1111@boxfi.uk>
+Icon: https://crossdarkrix.github.io/apt-repo/icons/com.crossdarkrix.adguardhome.png
+Version: 2.1.1.0-b.3
+Depends: python3, zsh, network-cmds
+Filename: debs/com.crossdarkrix.adguardhome_2.1.1.0-b.3_iphoneos-arm64e.deb
+Size: 18410428
+MD5sum: ad47addef21ba3f7de952dc5c8628f9b
+SHA1: 77e1efeb896eed7b25ddafe398a2db79deb0ea61
+SHA256: 2b0dd373092da8671737fd5db7b85bb5805035b3d4a550b54a7d18b52dce7aab
+
 Package: com.crossdarkrix.airplay
 Name: Airplay Speaker (rootless)
 Version: 1.0.9
